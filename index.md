@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "David Crawford"
-excerpt: "Technical Writer"
+excerpt: "Writer & Editor"
 classes: 
     wide
     dark-theme
@@ -21,14 +21,16 @@ Working with healthcare professionals and engineering teams, I’ve created a ra
 
 <h3>Current role</H3>
 
-In my role at Autodesk, my work includes transforming legacy functional specifications into structured Confluence documentation, defining source-of-truth and governance standards, and using AI-assisted workflows to improve doc quality. A majority of my day revolves around writing, interviewing SMEs, and improving how technical knowledge is organized and maintained.
+In my role at Kyndryl, my work includes transforming technical information into structured Confluence documentation, defining source-of-truth and governance standards, and using AI-assisted workflows to improve doc quality. A majority of my day revolves around writing, interviewing SMEs, and improving how technical knowledge is organized and maintained.
 
 <h2>Skills</h2>
 <h3>Core Skills</h3>
-<p>Technical documentation | Knowledge management | SOPs | Runbooks | Process documentation | Information architecture | Taxonomy | Metadata | Governance | Editorial QA | Content lifecycle | Gap analysis | SME interviews </p>
+<p><b>Writing</b> — Technical Writing, Creative Writing, Scriptwriting, Branching Dialogue, Game Writing</p>
+<p><b>Editing</b> — Technical Editing, Structural Editing, Copyediting, Source Verification</p>
+<p><b>Documentation</b> — SOPs, Runbooks, Job Aids, Knowledge Base Articles, Process Documentation</p>
+<p><b>Web Content</b> — SEO, Keyword Research, Web Copy, Content Strategy</p>
+<p><b>Workflow</b> — SME Interviews, AI-Assisted Drafting, Content Audits, Information Architecture</p>
+<p><b>Style Guides</b> — AP Stylebook, Microsoft Writing Style Guide</p>
 
 <h3>Tools & Technologies</h3>
-<p>ServiceNow | Confluence | SharePoint | Salesforce | MediaWiki | GitHub | Markdown | HTML | CSS | REST APIs | Power Automate | Visio | Camtasia | OBS | Microsoft Teams | Adobe Creative Suite | Microsoft Azure | AI | LLMs | Automation </p>
-
-<h3>Domains</h3>
-<p>Cloud documentation | Security policies | NIST | HIPAA | SaaS | B2B </p>
+<p>Confluence | ServiceNow | SharePoint | MediaWiki | GitHub | Power Automate | Microsoft Visio | Microsoft Office (Word, PowerPoint, Excel, Outlook) | Adobe Acrobat | Google Analytics | AI Tools (ChatGPT, Claude, Copilot, Qwen) </p>

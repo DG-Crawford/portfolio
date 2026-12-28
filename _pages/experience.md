@@ -13,15 +13,23 @@ author: davidcrawford
 
 <h3>Business Process Analyst II</h3>
 <div style="display:flex; justify-content:space-between; align-items:baseline;">
-  <span>Autodesk | Remote - Contract</span>
-  <span>May 2026 – Present</span>
+  <span>Kyndryl | Remote - Contract</span>
+  <span>Nov 2026 – Present</span>
 </div>    
 <ul>
-      <li>Migrated a 68-page functional specification into an organized knowledge base spanning domain concepts, application reference documentation, and historical context.</li>
-      <li>Designed source-of-truth matrix across Airtable, Confluence and Miro data models to route documentation to authoritative business rules and behaviors.</li>
-      <li>Documented content standards, including review cadence, templates, metadata, and other governance standards.</li>
-      <li>Developed an AI-assisted migration workflow with 94% of claims supported by a source-of-truth and 96% of legacy content accounted for, both achieving 100% after human review.</li>
-      <li>Performed a knowledge-base quality audit to identify gaps, duplicate content, and conflicting claims; corrected issues to improve consistency and reduce redundancy.</li>
+      <li>Drafted an application documentation template and program charter for a proposed rollout covering 75 Tier 1 applications within an enterprise portfolio.</li>
+    </ul>
+
+<h3>Business Process Analyst II</h3>
+<div style="display:flex; justify-content:space-between; align-items:baseline;">
+  <span>Autodesk | Remote - Contract</span>
+  <span>May 2026 – Oct 2026</span>
+</div>    
+<ul>
+      <li>Restructured and rewrote a 68-page functional specification into 70+ new Confluence knowledge base articles covering technical topics and reference materials.</li>
+      <li>Planned and wrote content standards, document templates, and guidance covering metadata, review schedules, and content maintenance for future authors.</li>
+      <li>Developed an AI-assisted migration workflow that accounted of approximately 96% of legacy content and traced 94% of claims to a source of truth, resolving remaining discrepancies through manual review.</li>
+      <li>Reviewed technical documentation for accuracy, consistency, contradictions, redundant content, and missing information based on authoritative sources across Airtable, Confluence, and Miro.</li>
     </ul>
 
 <h3>Enterprise Architecture and Solutions Technical Writer</h3>
@@ -30,11 +38,10 @@ author: davidcrawford
   <span>Aug 2025 – Jan 2026</span>
 </div>    
 <ul>
-      <li>Built Confluence and ServiceNow knowledge base repositories adhering to taxonomy, metadata, and governance standards to support enterprise architecture.</li>
-      <li>Designed a ServiceNow intake workflow that reduced draft-to-review cycle time from approximately 11 days to under 2.</li>
-      <li>Managed a cross-functional team developing a backup and recovery policy following NIST SP 800-34.</li>
-      <li>Designed LLM-assisted workflow for transcript summarization and mapping from SME discussion to structured templates.</li>
-      <li>Scoped an API-driven approach for capturing BCDR inventory data across 600+ applications.</li>
+      <li>Created 4 enterprise architecture knowledge bases in Confluence and ServiceNow and authored supporting taxonomy, metadata, and governance standards.</li>
+      <li>Authored project charter and backup and recovery policy following NIST SP 800-34, leading a cross-functional team of product managers, cybersecurity, and application owners.</li>
+      <li>Developed a workflow using a locally hosted language model to transform redacted SME transcripts and notes into edited first drafts in approximately 1 hour.</li>
+      <li>Established a structured review process alongside leadership that reduced draft-to-review turnaround from approximately 11 days to fewer than two.</li>
     </ul>
 
 <h3>Technical Writer</h3>
@@ -43,9 +50,10 @@ author: davidcrawford
   <span>Jul 2023 – Aug 2025</span>
 </div>
 <ul>
-      <li>Edited and published SOPs, how-to articles, and procedures from other authors for infrastructure and IT operations across MediaWiki and ServiceNow.</li>
-      <li>Interviewed 20+ subject-matter experts (SMEs) to capture missing context, resolve questions, and validate procedures and processes.</li>
-      <li>Used the MediaWiki API to extract article metadata to support content management and documented the process.</li>
+      <li>Edited and rewrote 100+ technical tutorials by other authors and independently authored 20+ standard operating procedures (SOPs), runbooks, and how-to articles.</li>
+      <li>Performed structural and sentence-level editing of technical material, reorganizing complex instructions and processes before publication in MediaWiki and ServiceNow.</li>
+      <li>Interviewed 20+ subject-matter experts (SMEs), including cloud architects, infrastructure engineers, and IT operations, to capture missing context, resolve questions, and validate procedures and processes.</li>
+      <li>Maintained content quality and editorial consistency across a MediaWiki knowledge base with 2,000+ articles spanning Windows, Linux, and IT operations.</li>
 </ul>
 
 <h3>Medical Technical Writer</h3>
@@ -54,9 +62,10 @@ author: davidcrawford
   <span>Sep 2021 – Aug 2023</span>
 </div>
 <ul>
-      <li>Wrote and published SOPs, protocols, job aids, and instructional documentation for Call Center, Physician, and Triage teams in a HIPAA-regulated healthcare environment.</li>
-      <li>Built a SharePoint repository for training and medical content, achieving a reported 90% user satisfaction rate and 258% increase in engagement within six months post-launch.</li>
-      <li>Created Power Automate workflows connecting Microsoft Office, Camtasia, and SnagIt tools to streamline document updates.</li>
+      <li>Wrote branching call scripts with context-specific dialogue and conditional responses, guiding the conversations for specific caller needs.</li>
+      <li>Authored and published SOPs, protocols, and training materials for call center agents, physicians, and triage teams in a HIPAA-regulated healthcare environment.</li>
+      <li>Built a SharePoint repository for training and medical content that achieved 90% user satisfaction through surveys and feedback and a 258% increase in engagement, measured through views, likes, and comments.</li>
+      <li>Published instructional materials and job aids from leadership requirements and employee demonstrations, owning content structure, wording, and detail level.</li>
 </ul>
 
 <h3>Writer and Editor</h3>
@@ -65,9 +74,9 @@ author: davidcrawford
   <span>Jun 2020 – Jul 2023</span>
 </div>
 <ul>
+      <li>Authored and edited approximately 90 in-game item descriptions for Medieval Overhaul, a published RimWorld modification with more than 3,500 five-star reviews.</li>
       <li>Managed keyword research and analytics to create user-focused content and improve discoverability and search performance.</li>
-      <li>Designed websites and marketing materials for small businesses; increased web traffic by 75% and organic leads by 200%.</li>
-      <li>Produced interactive narrative content for gaming communities, including a quest-overhaul project that received more than 3,500 five-star reviews.</li>
+      <li>Researched, authored, and maintained website content for small businesses; increased web traffic by 75% and organic leads by 200%.</li>
 </ul>
 
 ## Education
